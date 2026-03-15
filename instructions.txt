@@ -1,0 +1,4 @@
+docker run -d \
+--name dvwa \
+-p 8080:80 \
+vulnerables/web-dvwa
